@@ -24,10 +24,10 @@ _Screenshot coming soon_
 
 ## Tech Stack
 
-- **Node.js** — runtime
-- **SerpAPI** — Google Maps scraping
-- **Anthropic Claude API** — AI lead summaries
-- **Google Sheets API** — output delivery
+- **Node.js**: runtime
+- **SerpAPI**: Google Maps scraping
+- **Anthropic Claude API**: AI lead summaries
+- **Google Sheets API**: output delivery
 
 ---
 
@@ -48,9 +48,9 @@ npm install
 
 ### 3. Get your API keys
 
-- **SerpAPI** — sign up at [serpapi.com](https://serpapi.com) (free tier available)
-- **Anthropic API** — get your key at [console.anthropic.com](https://console.anthropic.com)
-- **Google Cloud** — enable the Google Sheets API and create a service account, then download the credentials JSON file
+- **SerpAPI**: sign up at [serpapi.com](https://serpapi.com) (free tier available)
+- **Anthropic API**: get your key at [console.anthropic.com](https://console.anthropic.com)
+- **Google Cloud**: enable the Google Sheets API and create a service account, then download the credentials JSON file
 
 ### 4. Create a `.env` file
 
